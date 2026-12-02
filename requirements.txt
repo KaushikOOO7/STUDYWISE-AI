@@ -1,6 +1,9 @@
-streamlit
-numpy
-pandas
-scikit-learn
-scipy
-joblib
+starlette>=0.47,<2
+uvicorn>=0.34,<1
+numpy>=2.0,<3
+pandas>=2.2,<4
+scikit-learn>=1.6,<2
+scipy>=1.14,<2
+joblib>=1.4,<2
+threadpoolctl>=3.5,<4
+pytest>=8,<9

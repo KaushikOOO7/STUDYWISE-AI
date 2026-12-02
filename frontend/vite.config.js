@@ -1,0 +1,11 @@
+import { defineConfig } from 'vite'
+
+export default defineConfig({
+  esbuild: { jsx: 'automatic' },
+  server: { proxy: { '/api': 'http://127.0.0.1:8501' } },
+  build: {
+    rollupOptions: {
+      output: { manualChunks: { charts: ['recharts'], react: ['react', 'react-dom/client', 'react-router-dom'] } },
+    },
+  },
+})

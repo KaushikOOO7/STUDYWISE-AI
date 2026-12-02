@@ -1,0 +1,1 @@
+"""STUDYWISE AI application modules."""

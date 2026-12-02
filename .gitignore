@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+**/.streamlit/secrets.toml
+frontend/node_modules/
+frontend/dist/
+models/training.lock
+*.log
+.DS_Store
