@@ -1,0 +1,80 @@
+{
+  "selected_k": 2,
+  "silhouette": 0.13252140420503547,
+  "comparison": [
+    {
+      "k": 2,
+      "silhouette": 0.13252140420503547,
+      "inertia": 3743.5361226506793
+    },
+    {
+      "k": 3,
+      "silhouette": 0.11662201622019443,
+      "inertia": 3461.444006531985
+    },
+    {
+      "k": 4,
+      "silhouette": 0.1163620174623579,
+      "inertia": 3267.023156867358
+    },
+    {
+      "k": 5,
+      "silhouette": 0.11285758955490736,
+      "inertia": 3090.609350990645
+    },
+    {
+      "k": 6,
+      "silhouette": 0.11004342724344829,
+      "inertia": 2942.6316550049964
+    }
+  ],
+  "distribution": {
+    "0": 211,
+    "1": 184
+  },
+  "profile": {
+    "0": {
+      "age": 16.37,
+      "Medu": 3.498,
+      "Fedu": 3.299,
+      "traveltime": 1.299,
+      "studytime": 2.133,
+      "failures": 0.104,
+      "famrel": 3.953,
+      "freetime": 3.199,
+      "absences": 5.853
+    },
+    "1": {
+      "age": 17.071,
+      "Medu": 1.891,
+      "Fedu": 1.63,
+      "traveltime": 1.62,
+      "studytime": 1.924,
+      "failures": 0.598,
+      "famrel": 3.935,
+      "freetime": 3.277,
+      "absences": 5.543
+    }
+  },
+  "pca_explained_variance": [
+    0.1884942411706611,
+    0.11507491449036154
+  ],
+  "features": [
+    "age",
+    "address",
+    "Medu",
+    "Fedu",
+    "traveltime",
+    "studytime",
+    "failures",
+    "schoolsup",
+    "famsup",
+    "activities",
+    "higher",
+    "internet",
+    "famrel",
+    "freetime",
+    "absences"
+  ]
+}
