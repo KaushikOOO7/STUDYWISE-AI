@@ -1,0 +1,130 @@
+{
+  "regression": {
+    "MAE": 3.034558567897175,
+    "MSE": 14.433192777637808,
+    "RMSE": 3.7991042072622605,
+    "R2": 0.296115117953634,
+    "selected_model": "Random Forest Regressor",
+    "selection_metric": "lowest five-fold CV MAE"
+  },
+  "classification": {
+    "Accuracy": 0.6962025316455697,
+    "Precision": 0.5294117647058824,
+    "Recall": 0.6923076923076923,
+    "F1": 0.6,
+    "ROC_AUC": 0.7271407837445574,
+    "selected_model": "Logistic Regression",
+    "selection_metric": "highest five-fold CV recall, then F1 and ROC-AUC",
+    "confusion_matrix": [
+      [
+        37,
+        16
+      ],
+      [
+        8,
+        18
+      ]
+    ],
+    "classification_report": {
+      "not_at_risk": {
+        "precision": 0.8222222222222222,
+        "recall": 0.6981132075471698,
+        "f1-score": 0.7551020408163265,
+        "support": 53.0
+      },
+      "at_risk": {
+        "precision": 0.5294117647058824,
+        "recall": 0.6923076923076923,
+        "f1-score": 0.6,
+        "support": 26.0
+      },
+      "accuracy": 0.6962025316455697,
+      "macro avg": {
+        "precision": 0.6758169934640523,
+        "recall": 0.695210449927431,
+        "f1-score": 0.6775510204081632,
+        "support": 79.0
+      },
+      "weighted avg": {
+        "precision": 0.7258542235459584,
+        "recall": 0.6962025316455697,
+        "f1-score": 0.7040557995350039,
+        "support": 79.0
+      }
+    },
+    "at_risk_test_support": 26,
+    "test_size": 79
+  },
+  "clustering": {
+    "selected_k": 2,
+    "silhouette": 0.13252140420503547,
+    "comparison": [
+      {
+        "k": 2,
+        "silhouette": 0.13252140420503547,
+        "inertia": 3743.5361226506793
+      },
+      {
+        "k": 3,
+        "silhouette": 0.11662201622019443,
+        "inertia": 3461.444006531985
+      },
+      {
+        "k": 4,
+        "silhouette": 0.1163620174623579,
+        "inertia": 3267.023156867358
+      },
+      {
+        "k": 5,
+        "silhouette": 0.11285758955490736,
+        "inertia": 3090.609350990645
+      },
+      {
+        "k": 6,
+        "silhouette": 0.11004342724344829,
+        "inertia": 2942.6316550049964
+      }
+    ],
+    "distribution": {
+      "0": 211,
+      "1": 184
+    },
+    "pca_explained_variance": [
+      0.1884942411706611,
+      0.11507491449036154
+    ],
+    "features": [
+      "age",
+      "address",
+      "Medu",
+      "Fedu",
+      "traveltime",
+      "studytime",
+      "failures",
+      "schoolsup",
+      "famsup",
+      "activities",
+      "higher",
+      "internet",
+      "famrel",
+      "freetime",
+      "absences"
+    ]
+  },
+  "metadata": {
+    "trained_at_utc": "2026-12-02T19:53:10.596003+00:00",
+    "python": "3.13.17",
+    "scikit_learn": "1.9.1",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "joblib": "1.6.0",
+    "seed": 42,
+    "rows": 395,
+    "risk_threshold": "G3 < 10 (project-defined)",
+    "grade_prediction_features_excluded": [
+      "G1",
+      "G2",
+      "G3"
+    ]
+  }
+}
