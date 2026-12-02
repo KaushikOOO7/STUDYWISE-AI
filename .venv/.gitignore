@@ -1,0 +1,11 @@
+cat > .gitignore <<'EOF'
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.pytest_cache/
+.streamlit/secrets.toml
+.DS_Store
+EOF 
